@@ -2,13 +2,14 @@
 #include <string>
 
 class BankAccount {
-    // initializing the attributes of the accounts.
+     //initializing the attributes of the accounts. Placed in the private domain to provide extra layers of control/protection over how variables are interacted with.
     std::string AccountHolder;
     double Balance;
 
 public:
-
-    // Used the set the initial account information!
+    // All of the public methods of accessing and manipulating data related to an account.
+  
+    // Used to set the initial account information! 
     void SetAccount(std::string NameOfHolder, double InitialBal) {
         AccountHolder = NameOfHolder;
         Balance = InitialBal;
